@@ -20,9 +20,10 @@ pnpm-debug.log*
 .env.*
 !.env.example
 
-# deployment scripts with sensitive server IPs (use deploy.*.example instead)
+# deployment scripts with sensitive server IPs or local paths (use deploy.*.example instead)
 deploy.bat
 deploy.ps1
+sync-obsidian.ps1
 
 # macOS-specific files
 .DS_Store
